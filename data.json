@@ -2434,7 +2434,7 @@
       "valueType": "IMAGE"
     },
     "id_wc_1": 36324,
-    "id_wc_2": 36324,
+    "id_wc_2": 23744,
     "marka": "Volkswagen",
     "model": "Touran",
     "rok": 2015,
@@ -2464,7 +2464,7 @@
     "wersja": "1.6 TDI DPF Cup",
     "slogan1": "7 osobowy",
     "slogan2": "1.6 TDI 105KM",
-    "status_sprzedany": "NIE",
+    "status_sprzedany": "TAK",
     " LINK_LINK-PUSTE-AUTO": "",
     "opis": "",
     "opis_ig": "",
